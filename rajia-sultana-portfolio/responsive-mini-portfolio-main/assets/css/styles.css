@@ -1,0 +1,488 @@
+/*=============== GOOGLE FONTS ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+
+/*=============== VARIABLES ===============*/
+:root {
+    --hue: 207;
+    --sat: 90%;
+    --lig: 61%;
+
+    --first-color: hsl(var(--hue), var(--sat), var(--lig));
+    --first-color-alt: hsl(var(--hue), var(--sat), 55%);
+
+    --title-color: hsl(var(--hue), 12%, 15%);
+    --text-color: hsl(var(--hue), 12%, 45%);
+
+    --body-color: hsl(var(--hue), 100%, 99%);
+    --container-color: #ffffff;
+
+    --body-font: "Poppins", sans-serif;
+
+    --h1-font-size: 1.8rem;
+    --h2-font-size: 1.25rem;
+    --normal-font-size: .938rem;
+    --small-font-size: .813rem;
+}
+
+
+/*=============== DARK THEME ===============*/
+body.dark-theme {
+    --title-color: hsl(var(--hue), 12%, 95%);
+    --text-color: hsl(var(--hue), 12%, 75%);
+    --body-color: hsl(var(--hue), 40%, 8%);
+    --container-color: hsl(var(--hue), 30%, 12%);
+}
+
+
+/*=============== BASE ===============*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    font-size: var(--normal-font-size);
+    background-color: var(--body-color);
+    color: var(--text-color);
+    transition: .3s;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--title-color);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-family: var(--body-font);
+}
+
+.container {
+    max-width: 968px;
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+}
+
+.grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+
+/*=============== PROFILE ===============*/
+.profile {
+    padding-top: 4rem;
+}
+
+.profile__container {
+    justify-items: center;
+}
+
+.profile__data {
+    text-align: center;
+}
+
+.profile__border {
+    width: 120px;
+    height: 120px;
+    border: 3px solid var(--first-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 1rem;
+}
+
+/*=============== PROFILE IMAGE ===============*/
+
+.profile__border {
+    width: 130px;
+    height: 130px;
+    border: 3px solid var(--first-color);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 1rem;
+    padding: 4px;
+}
+
+.profile__perfil {
+    width: 114px;
+    height: 114px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile__perfil img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+/*=============== PROJECT IMAGES ===============*/
+
+.projects__image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: .75rem;
+    margin-bottom: 1rem;
+}
+
+.projects__image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+.profile__name {
+    font-size: var(--h1-font-size);
+    margin-bottom: .25rem;
+}
+
+.profile__profession {
+    font-size: var(--normal-font-size);
+    font-weight: 400;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.profile__social {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.profile__social-link {
+    font-size: 1.4rem;
+    color: var(--text-color);
+    transition: .3s;
+}
+
+.profile__social-link:hover {
+    color: var(--first-color);
+    transform: translateY(-3px);
+}
+
+
+/*=============== PROFILE INFO ===============*/
+.profile__info {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    margin-top: 2rem;
+}
+
+.profile__info-number {
+    font-size: 1rem;
+    margin-bottom: .25rem;
+}
+
+.profile__info-description {
+    font-size: var(--small-font-size);
+    color: var(--text-color);
+}
+
+
+/*=============== BUTTONS ===============*/
+.profile__buttons {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin-top: 1.5rem;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    background: var(--first-color);
+    color: white;
+    padding: .9rem 1.5rem;
+    border-radius: .75rem;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.button:hover {
+    background: var(--first-color-alt);
+    transform: translateY(-3px);
+}
+
+.button__small {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+}
+
+.button__gray {
+    background: var(--container-color);
+    color: var(--title-color);
+    border: 1px solid hsl(var(--hue), 20%, 85%);
+}
+
+
+/*=============== FILTERS ===============*/
+.filters {
+    margin-top: 3rem;
+}
+
+.filters__content {
+    background: var(--container-color);
+    padding: .5rem;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .05);
+}
+
+.filters__button {
+    flex: 1;
+    padding: .75rem 1rem;
+    background: transparent;
+    color: var(--text-color);
+    border-radius: .75rem;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.filter-tab-active {
+    background: var(--first-color);
+    color: white;
+}
+
+.theme-button {
+    width: 45px;
+    height: 45px;
+    border-radius: .7rem;
+    background: transparent;
+    color: var(--text-color);
+    font-size: 1.2rem;
+}
+
+
+/*=============== PROJECTS ===============*/
+.projects__content {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.projects__card {
+    background: var(--container-color);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .06);
+    transition: .3s;
+}
+
+.projects__card:hover {
+    transform: translateY(-8px);
+}
+
+.project__icon {
+    width: 50px;
+    height: 50px;
+    background: hsla(var(--hue), var(--sat), var(--lig), .15);
+    color: var(--first-color);
+    border-radius: .8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.projects__title {
+    font-size: var(--h2-font-size);
+    margin-bottom: .5rem;
+}
+
+.projects__description {
+    font-size: var(--small-font-size);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.projects__button {
+    color: var(--first-color);
+    font-size: var(--small-font-size);
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+}
+
+
+/*=============== SKILLS ===============*/
+.skills__content {
+    display: none;
+}
+
+.skills__content.filters__active {
+    display: block;
+}
+
+.skills__area {
+    background: var(--container-color);
+    padding: 2rem;
+    border-radius: 1rem;
+    max-width: 700px;
+    margin: auto;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .06);
+}
+
+.skills__title {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.skills__box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.skills__group {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.skills__data {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+.skills__data > i {
+    color: var(--first-color);
+    font-size: 1.25rem;
+}
+
+.skills__name {
+    font-size: var(--normal-font-size);
+}
+
+.skills__level {
+    font-size: var(--small-font-size);
+    color: var(--text-color);
+}
+
+
+/*=============== FILTER CONTENT ===============*/
+
+.projects__content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/*=============== PROJECT IMAGES ===============*/
+
+.projects__image {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    border-radius: .75rem;
+    margin-bottom: 1rem;
+}
+
+.projects__image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/*=============== FOOTER ===============*/
+.footer {
+    text-align: center;
+    padding: 4rem 0 2rem;
+}
+
+.footer__copy {
+    font-size: var(--small-font-size);
+    color: var(--text-color);
+}
+
+
+/*=============== RESPONSIVE ===============*/
+@media screen and (max-width: 767px) {
+
+    .projects__content {
+        grid-template-columns: 1fr;
+    }
+
+    .skills__box {
+        grid-template-columns: 1fr;
+    }
+
+    .profile {
+        padding-top: 2rem;
+    }
+
+}
+
+
+/*=============== TABLET ===============*/
+@media screen and (min-width: 576px) {
+
+    .container {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .projects__content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/*=============== DESKTOP ===============*/
+@media screen and (min-width: 968px) {
+
+    :root {
+        --h1-font-size: 2rem;
+        --normal-font-size: 1rem;
+        --small-font-size: .875rem;
+    }
+
+    .profile {
+        padding-top: 5rem;
+    }
+
+    .projects__content {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
